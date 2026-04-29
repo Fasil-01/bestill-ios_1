@@ -1,0 +1,40 @@
+{
+  "source": "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Onboarding/Slides/Slide25_26_BeforeWeContinue.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Five minutes a moment — three moments a day.\nNot a lot. Quietly faithful.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 38
+        }
+      },
+      {
+        "comment": "",
+        "key": "Building ",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 88
+        }
+      },
+      {
+        "comment": "",
+        "key": "your",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 90
+        }
+      },
+      {
+        "comment": "",
+        "key": " practice…",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 92
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,72 @@
+{
+  "source": "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Onboarding/Slides/Slide36_Paywall.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "We will remind you\nbefore your trial ends.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 30
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nothing will be charged today.\nQuiet access, with no surprises.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 39
+        }
+      },
+      {
+        "comment": "",
+        "key": "CANCEL ANYTIME · 7 DAYS FREE",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 86
+        }
+      },
+      {
+        "comment": "",
+        "key": "$2.50",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 76
+        }
+      },
+      {
+        "comment": "",
+        "key": "/month, billed yearly as ",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 78
+        }
+      },
+      {
+        "comment": "",
+        "key": "$29.99",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 80
+        }
+      },
+      {
+        "comment": "",
+        "key": "Start for free",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "Continue free",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 105
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'bestill' in project 'bestill'
+➜ Explicit dependency on target 'BestillWidget' in project 'bestill'
+Target 'BestillWidget' in project 'bestill' (no dependencies)

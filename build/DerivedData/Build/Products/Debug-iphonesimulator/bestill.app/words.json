@@ -1,0 +1,52 @@
+[
+  {
+    "script": "hebrew",
+    "char": "רָפָה",
+    "word": "raphah",
+    "meaning": "to loosen, to let go, to sink",
+    "reference": "Psalm 46:10",
+    "story": "In Psalm 46:10, 'be still' does not mean silent. The Hebrew רָפָה (raphah) means to release your grip — to stop bracing. Stillness here is not silence; it is surrender.",
+    "nuance": null,
+    "cat": "peace"
+  },
+  {
+    "script": "hebrew",
+    "char": "חֶסֶד",
+    "word": "chesed",
+    "meaning": "lovingkindness, steadfast love, loyalty",
+    "reference": "Exodus 34:6",
+    "story": "On Sinai, God passed before Moses and proclaimed His own name: merciful, gracious, abounding in chesed. The word stayed with Israel forever — loyal love, covenant love, too rich for any single English word.",
+    "nuance": "Translators have tried lovingkindness, steadfast love, mercy; each catches only a corner.",
+    "cat": "love"
+  },
+  {
+    "script": "hebrew",
+    "char": "שָׁלוֹם",
+    "word": "shalom",
+    "meaning": "peace, wholeness, completeness",
+    "reference": "Numbers 6:26",
+    "story": "Shalom is more than 'peace'. It is the word for wholeness — what is when all the pieces are in their right place. The priestly blessing ends with this word, and so does every Hebrew goodbye.",
+    "nuance": null,
+    "cat": "peace"
+  },
+  {
+    "script": "greek",
+    "char": "ἀγάπη",
+    "word": "agapē",
+    "meaning": "self-giving love, divine love",
+    "reference": "1 Corinthians 13:4",
+    "story": "The Greeks had four words for love: eros, philia, storgē, and agapē. Paul reaches for the rarest. Agapē is not the love you fall into; it is the love you choose, the love that gives, the love that sets the cross at its centre.",
+    "nuance": null,
+    "cat": "love"
+  },
+  {
+    "script": "greek",
+    "char": "ἡσυχία",
+    "word": "hēsychia",
+    "meaning": "stillness, quietness, inner rest",
+    "reference": "1 Thessalonians 4:11",
+    "story": "Hēsychia is the word the desert fathers and Eastern Orthodox tradition gave to silent prayer — the stillness of a heart that has stopped striving. To live in hēsychia is to let the noise pass through you without disturbing the deep.",
+    "nuance": "The root of the modern word 'hesychasm' — the contemplative tradition of the Christian East.",
+    "cat": "presence"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Profile/AboutSheetView.swift" : {
+    "const-values" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/AboutSheetView.swiftconstvalues",
+    "dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/AboutSheetView.d",
+    "diagnostics" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/AboutSheetView.dia",
+    "object" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/AboutSheetView.o",
+    "swift-dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/AboutSheetView.swiftdeps"
+  },
+  "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Profile/ManageSubscriptionView.swift" : {
+    "const-values" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/ManageSubscriptionView.swiftconstvalues",
+    "dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/ManageSubscriptionView.d",
+    "diagnostics" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/ManageSubscriptionView.dia",
+    "object" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/ManageSubscriptionView.o",
+    "swift-dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/ManageSubscriptionView.swiftdeps"
+  },
+  "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Profile/ProfileSheetView.swift" : {
+    "const-values" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/ProfileSheetView.swiftconstvalues",
+    "dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/ProfileSheetView.d",
+    "diagnostics" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/ProfileSheetView.dia",
+    "object" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/ProfileSheetView.o",
+    "swift-dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/ProfileSheetView.swiftdeps"
+  }
+}

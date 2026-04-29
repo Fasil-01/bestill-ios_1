@@ -1,0 +1,24 @@
+{
+  "source": "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Widget/WidgetPreviewView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "WIDGET PREVIEW",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "BESTILL",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 369
+        }
+      }
+    ]
+  },
+  "version": 1
+}

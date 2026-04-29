@@ -1,0 +1,80 @@
+{
+  "source": "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Reader/ReaderView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "—",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 524
+        }
+      },
+      {
+        "comment": "",
+        "key": "I say",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 528
+        }
+      },
+      {
+        "comment": "",
+        "key": "—",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 533
+        }
+      },
+      {
+        "comment": "",
+        "key": "“",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 695
+        }
+      },
+      {
+        "comment": "",
+        "key": "”",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 704
+        }
+      },
+      {
+        "comment": "",
+        "key": "·",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 790
+        }
+      },
+      {
+        "comment": "",
+        "key": "PRAYER",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 791
+        }
+      },
+      {
+        "comment": "",
+        "key": "·",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 795
+        }
+      },
+      {
+        "comment": "",
+        "key": "Amen",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 841
+        }
+      }
+    ]
+  },
+  "version": 1
+}

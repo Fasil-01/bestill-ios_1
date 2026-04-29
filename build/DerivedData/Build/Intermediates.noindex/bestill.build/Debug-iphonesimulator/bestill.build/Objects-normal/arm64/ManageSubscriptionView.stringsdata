@@ -1,0 +1,168 @@
+{
+  "source": "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Profile/ManageSubscriptionView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Keep subscription",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 107
+        }
+      },
+      {
+        "comment": "",
+        "key": "You are on ",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 126
+        }
+      },
+      {
+        "comment": "",
+        "key": " ",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 409
+        }
+      },
+      {
+        "comment": "",
+        "key": "Current",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 418
+        }
+      },
+      {
+        "comment": "",
+        "key": "·",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 747
+        }
+      },
+      {
+        "comment": "",
+        "key": "Terms",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 740
+        }
+      },
+      {
+        "comment": "",
+        "key": "Privacy",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 751
+        }
+      },
+      {
+        "comment": "",
+        "key": "Subscription",
+        "location": {
+          "startingColumn": 13,
+          "startingLine": 1060
+        }
+      },
+      {
+        "comment": "",
+        "key": "We will remind you\nbefore your trial ends.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 927
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nothing will be charged today.\nQuiet access, with no surprises.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 936
+        }
+      },
+      {
+        "comment": "",
+        "key": "CANCEL ANYTIME · 7 DAYS FREE",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 983
+        }
+      },
+      {
+        "comment": "",
+        "key": "/month, billed yearly as ",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 975
+        }
+      },
+      {
+        "comment": "",
+        "key": "Start for free",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 997
+        }
+      },
+      {
+        "comment": "",
+        "key": "Continue free",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 1008
+        }
+      },
+      {
+        "comment": "",
+        "key": "·",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 1021
+        }
+      },
+      {
+        "comment": "",
+        "key": "·",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 1025
+        }
+      },
+      {
+        "comment": "",
+        "key": "Restore",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 1018
+        }
+      },
+      {
+        "comment": "",
+        "key": "Terms",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 1022
+        }
+      },
+      {
+        "comment": "",
+        "key": "Privacy",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 1026
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 1066
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,23 @@
+{
+  "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Models/OnboardingState.swift" : {
+    "const-values" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/OnboardingState.swiftconstvalues",
+    "dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/OnboardingState.d",
+    "diagnostics" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/OnboardingState.dia",
+    "object" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/OnboardingState.o",
+    "swift-dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/OnboardingState.swiftdeps"
+  },
+  "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Models/StreakState.swift" : {
+    "const-values" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/StreakState.swiftconstvalues",
+    "dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/StreakState.d",
+    "diagnostics" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/StreakState.dia",
+    "object" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/StreakState.o",
+    "swift-dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/StreakState.swiftdeps"
+  },
+  "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Services/MoodService.swift" : {
+    "const-values" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/MoodService.swiftconstvalues",
+    "dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/MoodService.d",
+    "diagnostics" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/MoodService.dia",
+    "object" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/MoodService.o",
+    "swift-dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/MoodService.swiftdeps"
+  }
+}

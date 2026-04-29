@@ -1,0 +1,216 @@
+{
+  "source": "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Profile/ProfileSheetView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Hello, ",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 130
+        }
+      },
+      {
+        "comment": "",
+        "key": "Close",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "member since %@",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 139
+        }
+      },
+      {
+        "comment": "",
+        "key": "Trial",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 202
+        }
+      },
+      {
+        "comment": "",
+        "key": "·",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 205
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld days left",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 208
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 230
+        }
+      },
+      {
+        "comment": "",
+        "key": "days of stillness",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 236
+        }
+      },
+      {
+        "comment": "",
+        "key": "your practice",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 296
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nothing saved yet. Tap the heart on any verse to keep it here.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 376
+        }
+      },
+      {
+        "comment": "",
+        "key": "Themes",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 710
+        }
+      },
+      {
+        "comment": "",
+        "key": "Unlock all",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 758
+        }
+      },
+      {
+        "comment": "",
+        "key": "Curated mixes",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 832
+        }
+      },
+      {
+        "comment": "",
+        "key": "see all",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 836
+        }
+      },
+      {
+        "comment": "",
+        "key": "MIX",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 875
+        }
+      },
+      {
+        "comment": "",
+        "key": "Aa",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 935
+        }
+      },
+      {
+        "comment": "",
+        "key": "Free",
+        "location": {
+          "startingColumn": 52,
+          "startingLine": 942
+        }
+      },
+      {
+        "comment": "",
+        "key": "Plus",
+        "location": {
+          "startingColumn": 71,
+          "startingLine": 942
+        }
+      },
+      {
+        "comment": "",
+        "key": "Plus",
+        "location": {
+          "startingColumn": 80,
+          "startingLine": 942
+        }
+      },
+      {
+        "comment": "",
+        "key": "PIN TO HOME SCREEN",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 1072
+        }
+      },
+      {
+        "comment": "",
+        "key": "Your ",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 1078
+        }
+      },
+      {
+        "comment": "",
+        "key": "widgets",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 1078
+        }
+      },
+      {
+        "comment": "",
+        "key": "A small doorway into stillness, on the screens you already carry. Today's verse, quietly present.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 1082
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ · %@",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 1155
+        }
+      },
+      {
+        "comment": "",
+        "key": "today",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 1166
+        }
+      },
+      {
+        "comment": "",
+        "key": "VERSE · TODAY",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 1186
+        }
+      }
+    ]
+  },
+  "version": 1
+}

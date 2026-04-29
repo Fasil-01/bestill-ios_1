@@ -1,0 +1,37 @@
+{
+  "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Onboarding/Slides/Slide18_Heart.swift" : {
+    "const-values" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide18_Heart.swiftconstvalues",
+    "dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide18_Heart.d",
+    "diagnostics" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide18_Heart.dia",
+    "object" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide18_Heart.o",
+    "swift-dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide18_Heart.swiftdeps"
+  },
+  "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Onboarding/Slides/Slide19_HeartMirror.swift" : {
+    "const-values" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide19_HeartMirror.swiftconstvalues",
+    "dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide19_HeartMirror.d",
+    "diagnostics" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide19_HeartMirror.dia",
+    "object" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide19_HeartMirror.o",
+    "swift-dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide19_HeartMirror.swiftdeps"
+  },
+  "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Onboarding/Slides/Slide20_PracticeShape.swift" : {
+    "const-values" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide20_PracticeShape.swiftconstvalues",
+    "dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide20_PracticeShape.d",
+    "diagnostics" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide20_PracticeShape.dia",
+    "object" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide20_PracticeShape.o",
+    "swift-dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide20_PracticeShape.swiftdeps"
+  },
+  "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Onboarding/Slides/Slide21_22_23_FirstPractice.swift" : {
+    "const-values" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide21_22_23_FirstPractice.swiftconstvalues",
+    "dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide21_22_23_FirstPractice.d",
+    "diagnostics" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide21_22_23_FirstPractice.dia",
+    "object" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide21_22_23_FirstPractice.o",
+    "swift-dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide21_22_23_FirstPractice.swiftdeps"
+  },
+  "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Onboarding/Slides/Slide24_YouDidIt.swift" : {
+    "const-values" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide24_YouDidIt.swiftconstvalues",
+    "dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide24_YouDidIt.d",
+    "diagnostics" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide24_YouDidIt.dia",
+    "object" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide24_YouDidIt.o",
+    "swift-dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/DerivedData/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/Slide24_YouDidIt.swiftdeps"
+  }
+}

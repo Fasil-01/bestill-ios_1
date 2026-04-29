@@ -1,0 +1,42 @@
+[
+  {
+    "id": "augustine_restless",
+    "text": "You have made us for yourself, O Lord, and our hearts are restless until they rest in you.",
+    "author": "Augustine",
+    "source": "Confessions, Book I",
+    "year": "c. 400",
+    "cat": "peace"
+  },
+  {
+    "id": "bonhoeffer_stillness",
+    "text": "We are silent in the early hours of each day, because God ought to have the first word, and we are silent before going to sleep, because the last word also belongs to God.",
+    "author": "Dietrich Bonhoeffer",
+    "source": "Life Together",
+    "year": "1939",
+    "cat": "peace"
+  },
+  {
+    "id": "julian_well",
+    "text": "All shall be well, and all shall be well, and all manner of thing shall be well.",
+    "author": "Julian of Norwich",
+    "source": "Revelations of Divine Love",
+    "year": "c. 1395",
+    "cat": "hope"
+  },
+  {
+    "id": "lewis_wait",
+    "text": "We are not necessarily doubting that God will do the best for us; we are wondering how painful the best will turn out to be.",
+    "author": "C. S. Lewis",
+    "source": "Letters",
+    "year": "1956",
+    "cat": "hope"
+  },
+  {
+    "id": "merton_silence",
+    "text": "If we have no silence, God is not heard in our music. If we have no rest, God does not bless our work.",
+    "author": "Thomas Merton",
+    "source": "No Man Is an Island",
+    "year": "1955",
+    "cat": "presence"
+  }
+]

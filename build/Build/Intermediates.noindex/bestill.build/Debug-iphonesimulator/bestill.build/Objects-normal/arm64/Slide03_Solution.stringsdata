@@ -1,0 +1,32 @@
+{
+  "source": "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Onboarding/Slides/Slide03_Solution.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "A verse from Scripture. A voice from the tradition.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 32
+        }
+      },
+      {
+        "comment": "",
+        "key": "A word of Hebrew or Greek. Then a prayer.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 33
+        }
+      },
+      {
+        "comment": "",
+        "key": "Five minutes per moment. One Amen.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 34
+        }
+      }
+    ]
+  },
+  "version": 1
+}

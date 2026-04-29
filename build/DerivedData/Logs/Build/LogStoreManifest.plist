@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>12</integer>
+	<key>logs</key>
+	<dict>
+		<key>2E6583BE-19FB-49C7-93E2-EA28247B96A6</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>2E6583BE-19FB-49C7-93E2-EA28247B96A6.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>bestill project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>bestill</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project bestill with scheme bestill and configuration Debug</string>
+			<key>timeStartedRecording</key>
+			<real>799014474.17733598</real>
+			<key>timeStoppedRecording</key>
+			<real>799014485.20106196</real>
+			<key>title</key>
+			<string>Building project bestill with scheme bestill and configuration Debug</string>
+			<key>uniqueIdentifier</key>
+			<string>2E6583BE-19FB-49C7-93E2-EA28247B96A6</string>
+		</dict>
+		<key>2F965D22-F587-4DEA-A8E2-571D21C8C25A</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>2F965D22-F587-4DEA-A8E2-571D21C8C25A.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>bestill project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>bestill</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project bestill with scheme bestill and configuration Debug</string>
+			<key>timeStartedRecording</key>
+			<real>798934948.50409901</real>
+			<key>timeStoppedRecording</key>
+			<real>798934951.34141004</real>
+			<key>title</key>
+			<string>Building project bestill with scheme bestill and configuration Debug</string>
+			<key>uniqueIdentifier</key>
+			<string>2F965D22-F587-4DEA-A8E2-571D21C8C25A</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

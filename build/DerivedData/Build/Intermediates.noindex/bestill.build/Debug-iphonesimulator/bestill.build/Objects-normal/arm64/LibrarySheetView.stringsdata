@@ -1,0 +1,48 @@
+{
+  "source": "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Library/LibrarySheetView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "what you’ve gathered",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 92
+        }
+      },
+      {
+        "comment": "",
+        "key": "every entry",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 116
+        }
+      },
+      {
+        "comment": "",
+        "key": "on ",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 160
+        }
+      },
+      {
+        "comment": "",
+        "key": " today",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 164
+        }
+      },
+      {
+        "comment": "",
+        "key": "all themes today",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 167
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,23 @@
+{
+  "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/DesignSystem/BrandMark.swift" : {
+    "const-values" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/BrandMark.swiftconstvalues",
+    "dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/BrandMark.d",
+    "diagnostics" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/BrandMark.dia",
+    "object" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/BrandMark.o",
+    "swift-dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/BrandMark.swiftdeps"
+  },
+  "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Mood/MoodCheckInView.swift" : {
+    "const-values" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/MoodCheckInView.swiftconstvalues",
+    "dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/MoodCheckInView.d",
+    "diagnostics" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/MoodCheckInView.dia",
+    "object" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/MoodCheckInView.o",
+    "swift-dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/MoodCheckInView.swiftdeps"
+  },
+  "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Widget/WidgetPreviewView.swift" : {
+    "const-values" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/WidgetPreviewView.swiftconstvalues",
+    "dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/WidgetPreviewView.d",
+    "diagnostics" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/WidgetPreviewView.dia",
+    "object" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/WidgetPreviewView.o",
+    "swift-dependencies" : "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/build/Build/Intermediates.noindex/bestill.build/Debug-iphonesimulator/bestill.build/Objects-normal/arm64/WidgetPreviewView.swiftdeps"
+  }
+}

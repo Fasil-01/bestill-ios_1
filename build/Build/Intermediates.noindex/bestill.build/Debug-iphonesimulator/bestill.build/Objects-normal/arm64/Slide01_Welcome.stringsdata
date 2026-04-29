@@ -1,0 +1,48 @@
+{
+  "source": "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Onboarding/Slides/Slide01_Welcome.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "bestill",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 29
+        }
+      },
+      {
+        "comment": "",
+        "key": "tap to begin · take your time",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 49
+        }
+      },
+      {
+        "comment": "",
+        "key": "Three words, three times a day.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "One verse. One voice. One word of Hebrew or Greek.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 40
+        }
+      },
+      {
+        "comment": "",
+        "key": "Begin",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 57
+        }
+      }
+    ]
+  },
+  "version": 1
+}

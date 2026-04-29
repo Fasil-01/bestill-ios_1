@@ -1,0 +1,56 @@
+{
+  "source": "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Onboarding/Slides/Slide21_22_23_FirstPractice.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Be still, and know that I am God.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "PSALM 46:10 · NIV",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "PRAYER",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "Lord, quiet the storm inside me today. Speak peace over my anxious thoughts.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 101
+        }
+      },
+      {
+        "comment": "",
+        "key": "✓ sealed",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 177
+        }
+      },
+      {
+        "comment": "",
+        "key": "— Amen —",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 157
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,32 @@
+{
+  "source": "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Onboarding/Slides/Slide35_MadeByHand.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "one\nperson",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 43
+        }
+      },
+      {
+        "comment": "",
+        "key": "CURATED BY HAND — NOT BY AN ALGORITHM",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 48
+        }
+      },
+      {
+        "comment": "",
+        "key": "“The app is not a performance of stillness. It is a small doorway into it.”",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 69
+        }
+      }
+    ]
+  },
+  "version": 1
+}

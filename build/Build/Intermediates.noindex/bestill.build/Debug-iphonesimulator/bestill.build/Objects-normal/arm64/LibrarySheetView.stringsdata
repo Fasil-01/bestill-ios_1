@@ -1,0 +1,192 @@
+{
+  "source": "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Library/LibrarySheetView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "what you keep",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 157
+        }
+      },
+      {
+        "comment": "",
+        "key": "every page",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 206
+        }
+      },
+      {
+        "comment": "",
+        "key": "on ",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 359
+        }
+      },
+      {
+        "comment": "",
+        "key": " today",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 363
+        }
+      },
+      {
+        "comment": "",
+        "key": "all themes today",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 366
+        }
+      },
+      {
+        "comment": "",
+        "key": "Library",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 645
+        }
+      },
+      {
+        "comment": "",
+        "key": "Unsave",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 793
+        }
+      },
+      {
+        "comment": "",
+        "key": "Delete",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 882
+        }
+      },
+      {
+        "comment": "",
+        "key": "·",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 932
+        }
+      },
+      {
+        "comment": "",
+        "key": "“%@”",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 1060
+        }
+      },
+      {
+        "comment": "",
+        "key": "·",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 1145
+        }
+      },
+      {
+        "comment": "",
+        "key": "“%@”",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 1276
+        }
+      },
+      {
+        "comment": "",
+        "key": "1",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 1626
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 1626
+        }
+      },
+      {
+        "comment": "",
+        "key": "YOUR PATH TODAY",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 1679
+        }
+      },
+      {
+        "comment": "",
+        "key": "A PATH YOU CAN TAKE",
+        "location": {
+          "startingColumn": 61,
+          "startingLine": 1679
+        }
+      },
+      {
+        "comment": "",
+        "key": "Read this theme today",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 1702
+        }
+      },
+      {
+        "comment": "",
+        "key": "“%@”",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 1777
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@, ",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 1854
+        }
+      },
+      {
+        "comment": "",
+        "key": ".",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 1858
+        }
+      },
+      {
+        "comment": "",
+        "key": "a quiet shelf to return to.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 1864
+        }
+      },
+      {
+        "comment": "",
+        "key": "CONTINUE · %@",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 1910
+        }
+      },
+      {
+        "comment": "",
+        "key": "BESTILL",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 2007
+        }
+      }
+    ]
+  },
+  "version": 1
+}

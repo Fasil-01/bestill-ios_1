@@ -1,0 +1,24 @@
+{
+  "source": "/Volumes/Macintosh_HD/Users/user292247/Downloads/bestill-ios_1/bestill-ios/bestill/Features/Onboarding/Slides/Slide28_ThirtyDaysPath.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "In thirty days",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "30d",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 50
+        }
+      }
+    ]
+  },
+  "version": 1
+}
